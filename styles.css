@@ -335,3 +335,9 @@ select { font: inherit; border: 1.5px solid var(--line-2); border-radius: 999px;
   .res-list { grid-template-columns: 1fr; }
   .lb-nav { display: none; }
 }
+.topbar nav button, .brand b { white-space: nowrap; }
+@media (max-width: 440px) {
+  .brand span { display: none; }
+  .start-bar { flex-wrap: nowrap; }
+  .start-bar > div { font-size: .85rem; }
+}
