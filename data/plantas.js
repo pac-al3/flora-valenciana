@@ -100,7 +100,7 @@ p("Tilo", "Til·ler", "Tilia platyphyllos", "Malvaceae", "Árbol", "Caduca", "Au
   "Barrancos frescos de montaña (Els Ports, Penyagolosa); escaso.",
   "Árbol de sombra en parques y paseos de clima fresco.",
   "Hojas acorazonadas y flores olorosas unidas a una bráctea alargada; con ellas se hace la tila.");
-p("Arce de Granada", "Auró", "Acer opalus subsp. granatense", "Sapindaceae", "Árbol", "Caduca", "Autóctona",
+p("Arce de Granada", "Auró / blada", "Acer opalus subsp. granatense", "Sapindaceae", "Árbol", "Caduca", "Autóctona",
   "Montaña media, barrancos frescos.",
   "Ornamental por su color en otoño.",
   "Hojas palmeadas con 5 lóbulos y frutos alados dobles (disámaras).", "", { inat: "Acer opalus" });
@@ -402,7 +402,7 @@ p("Silene de Ifach", "Silene d'Ifac", "Silene hifacensis", "Caryophyllaceae", "F
   "Acantilados calizos del norte de Alicante (Penyal d'Ifac, Montgó).",
   "Conservación (endemismo amenazado).",
   "Endemismo de la costa de Alicante e Ibiza, en peligro de extinción.", "endemismo litoral");
-p("Sosa alacranera", "Salicorn", "Sarcocornia fruticosa", "Amaranthaceae", "Acuática / palustre", "Perenne", "Autóctona",
+p("Sosa alacranera", "Salicorn / cirialera", "Sarcocornia fruticosa", "Amaranthaceae", "Acuática / palustre", "Perenne", "Autóctona",
   "Saladares que se encharcan (Albufera, Santa Pola, Torrevieja).",
   "Restauración de saladares.",
   "Tallos carnosos articulados, sin hojas visibles; en otoño se ponen rojizos.", "litoral");
@@ -444,7 +444,7 @@ p("Amapola", "Rosella", "Papaver rhoeas", "Papaveraceae", "Flor / herbácea", "A
   "Campos de cereal, cunetas y terrenos removidos.",
   "Praderas floridas.",
   "Pétalos rojos muy finos, a menudo con una mancha negra en la base.");
-p("Caléndula silvestre", "Gojat", "Calendula arvensis", "Asteraceae", "Flor / herbácea", "Anual", "Autóctona",
+p("Caléndula silvestre", "Gojat / ungla de gat", "Calendula arvensis", "Asteraceae", "Flor / herbácea", "Anual", "Autóctona",
   "Campos de cultivo y bordes de caminos.",
   "Praderas floridas y atracción de polinizadores.",
   "Flores naranjas pequeñas que se abren con el sol y se cierran de noche.");
@@ -480,7 +480,7 @@ p("Gladiolo silvestre", "Gladiol", "Gladiolus italicus", "Iridaceae", "Flor / he
   "Campos de cereal y bancales.",
   "Bulbosa (cormo) para praderas.",
   "Espiga de flores magenta todas hacia el mismo lado y hojas en espada.");
-p("Orquídea espejo", "Abellera", "Ophrys speculum", "Orchidaceae", "Flor / herbácea", "Perenne", "Autóctona",
+p("Orquídea espejo", "Abellera / mosques blaves", "Ophrys speculum", "Orchidaceae", "Flor / herbácea", "Perenne", "Autóctona",
   "Prados secos y claros de matorral calizo.",
   "Conservación: no se debe arrancar.",
   "Su labelo parece un insecto con un espejo azul brillante: engaña a los machos para que la polinicen.");
@@ -542,7 +542,7 @@ p("Flor de Pascua", "Flor de Nadal", "Euphorbia pulcherrima", "Euphorbiaceae", "
   "Macetas en Navidad; en la costa cálida se hace arbusto en el exterior.",
   "Planta de temporada navideña.",
   "Lo rojo son brácteas, no pétalos. Tiene látex irritante.", "temporada toxica");
-p("Dondiego de noche", "Meravella", "Mirabilis jalapa", "Nyctaginaceae", "Flor / herbácea", "Perenne", "Cultivada / ornamental",
+p("Dondiego de noche", "Meravella / flor de nit", "Mirabilis jalapa", "Nyctaginaceae", "Flor / herbácea", "Perenne", "Cultivada / ornamental",
   "Patios, márgenes y jardines antiguos.",
   "Planta de patio muy resistente.",
   "Sus flores se abren al atardecer; en una misma planta hay flores de varios colores.");
@@ -658,7 +658,7 @@ p("Vid / parra", "Cep / vinya", "Vitis vinifera", "Vitaceae", "Trepadora", "Cadu
   "Viñedos del interior (Utiel-Requena, Alicante) y parras de patio.",
   "Parras para sombra en pérgolas.",
   "Se agarra con zarcillos. Hojas palmeadas lobuladas y racimos de uva.", "frutal");
-p("Parra virgen", "Parra verge", "Parthenocissus tricuspidata", "Vitaceae", "Trepadora", "Caduca", "Cultivada / ornamental",
+p("Parra virgen", "Parra verge / heura del Japó", "Parthenocissus tricuspidata", "Vitaceae", "Trepadora", "Caduca", "Cultivada / ornamental",
   "Fachadas y muros.",
   "Cubrir fachadas; rojo intenso en otoño.",
   "Se pega a la pared con zarcillos acabados en ventosas.");
@@ -686,11 +686,11 @@ p("Trompeta de Virginia", "Bignònia de Virgínia", "Campsis radicans", "Bignoni
   "Muros y pérgolas.",
   "Trepadora de flor naranja en verano.",
   "Flores naranjas en trompeta; trepa con raíces aéreas.");
-p("Pasionaria", "Passionera", "Passiflora caerulea", "Passifloraceae", "Trepadora", "Perenne", "Cultivada / ornamental",
+p("Pasionaria", "Passionera / flor de la passió", "Passiflora caerulea", "Passifloraceae", "Trepadora", "Perenne", "Cultivada / ornamental",
   "Vallas y celosías.",
   "Trepadora de flor llamativa.",
   "La flor parece tener una corona de filamentos; se agarra con zarcillos.");
-p("Campanilla morada / ipomea", "Ipomea", "Ipomoea indica", "Convolvulaceae", "Trepadora", "Perenne", "Invasora",
+p("Campanilla morada / ipomea", "Campanera morada / ipomea", "Ipomoea indica", "Convolvulaceae", "Trepadora", "Perenne", "Invasora",
   "Vallas, solares y riberas de la costa.",
   "Se desaconseja plantarla: cubre y ahoga la vegetación.",
   "Flores azul-violeta en embudo que se vuelven rosadas por la tarde.");
@@ -720,7 +720,7 @@ p("Palmera pindó", "Palmera pindó", "Syagrus romanzoffiana", "Arecaceae", "Pal
   "Calles y jardines costeros.",
   "Palmera de alineación de crecimiento rápido.",
   "Hojas pinnadas, largas y arqueadas, con aspecto de plumero; racimos de frutos naranjas.", "urbano");
-p("Palmito elevado / palmera de Fortune", "Palmera xinesa", "Trachycarpus fortunei", "Arecaceae", "Palmera", "Perenne", "Cultivada / ornamental",
+p("Palmito elevado / palmera de Fortune", "Palmera excelsa / palmera xinesa", "Trachycarpus fortunei", "Arecaceae", "Palmera", "Perenne", "Cultivada / ornamental",
   "Jardines del interior (aguanta heladas).",
   "Palmera para zonas frías.",
   "Tronco cubierto de fibras marrones como una manta; hojas en abanico.");
@@ -750,7 +750,7 @@ p("Uña de gato / hierba del cuchillo", "Bàlsam", "Carpobrotus edulis", "Aizoac
   "Dunas, acantilados y taludes litorales.",
   "Está en el Catálogo Español de Especies Exóticas Invasoras: prohibido plantarla.",
   "Forma alfombras que ahogan la flora de las dunas. Hojas carnosas de sección triangular.", "litoral");
-p("Chumbera", "Figuera de pala / palera", "Opuntia ficus-indica", "Cactaceae", "Suculenta / cactus", "Perenne", "Cultivada / ornamental",
+p("Chumbera", "Figuera de pala / palera / figuera de moro", "Opuntia ficus-indica", "Cactaceae", "Suculenta / cactus", "Perenne", "Cultivada / ornamental",
   "Márgenes de bancales y laderas soleadas.",
   "Lindes y setos en zonas secas.",
   "Sus palas son tallos aplanados. Ha sufrido mucho por la cochinilla del carmín (Dactylopius opuntiae).", "xero");
@@ -816,7 +816,7 @@ p("Cerezo", "Cirerer", "Prunus avium", "Rosaceae", "Árbol", "Caduca", "Cultivad
   "Montaña de Alicante (Vall de la Gallinera) y del interior.",
   "Frutal y ornamental por su floración.",
   "Corteza brillante que se pela en tiras horizontales; flores blancas en ramilletes.", "frutal");
-p("Ciruelo rojo / de Pissard", "Pruner de fulla roja", "Prunus cerasifera", "Rosaceae", "Árbol", "Caduca", "Cultivada / ornamental",
+p("Ciruelo rojo / de Pissard", "Mirabolà / pruner de fulla roja", "Prunus cerasifera", "Rosaceae", "Árbol", "Caduca", "Cultivada / ornamental",
   "Calles y parques.",
   "Arbolado ornamental pequeño por sus hojas púrpuras.",
   "Hojas de color púrpura y flores rosa pálido a finales de invierno.", "urbano");
@@ -894,7 +894,7 @@ p("Tipuana", "Tipuana", "Tipuana tipu", "Fabaceae", "Árbol", "Caduca", "Cultiva
   "Avenidas y parques urbanos.",
   "Árbol de alineación de copa ancha.",
   "Flores amarillas en verano y frutos con un ala, como una sámara.", "urbano");
-p("Braquiquito", "Braquiquíton", "Brachychiton populneus", "Malvaceae", "Árbol", "Perenne", "Cultivada / ornamental",
+p("Braquiquito", "Braquiquíton / arbre ampolla", "Brachychiton populneus", "Malvaceae", "Árbol", "Perenne", "Cultivada / ornamental",
   "Calles, rotondas y medianas.",
   "Arbolado de alineación resistente a la sequía.",
   "Hojas parecidas a las del chopo y frutos leñosos en forma de barca.", "urbano xero");
@@ -914,7 +914,7 @@ p("Pimentero brasileño", "Pebrer del Brasil", "Schinus terebinthifolia", "Anaca
   "Calles y parques de la costa.",
   "Árbol de alineación pequeño.",
   "Hojas compuestas con pocos foliolos anchos y racimos de frutos rojos; ramas no colgantes.", "urbano");
-p("Sófora", "Sòfora", "Styphnolobium japonicum", "Fabaceae", "Árbol", "Caduca", "Cultivada / ornamental",
+p("Sófora", "Sòfora / acàcia del Japó", "Styphnolobium japonicum", "Fabaceae", "Árbol", "Caduca", "Cultivada / ornamental",
   "Calles y plazas.",
   "Árbol de alineación.",
   "Antes se llamaba Sophora japonica. Frutos como rosarios (legumbres estranguladas).", "urbano");
@@ -954,7 +954,7 @@ p("Jabonero de la China", "Kelreutèria", "Koelreuteria paniculata", "Sapindacea
   "Calles y parques.",
   "Árbol de alineación pequeño.",
   "Flores amarillas en verano y frutos como farolillos de papel.", "urbano");
-p("Pica-pica / lagunaria", "Lagunària", "Lagunaria patersonii", "Malvaceae", "Árbol", "Perenne", "Cultivada / ornamental",
+p("Pica-pica / lagunaria", "Lagunària", "Lagunaria patersonia", "Malvaceae", "Árbol", "Perenne", "Cultivada / ornamental",
   "Paseos marítimos y calles.",
   "Árbol de alineación que aguanta la brisa marina.",
   "Flores rosas como de hibisco. Las cápsulas tienen pelillos que pican.", "urbano litoral");
@@ -1020,7 +1020,7 @@ p("Pitosporo", "Pitòspor", "Pittosporum tobira", "Pittosporaceae", "Arbusto", "
   "Jardines costeros.",
   "Setos; aguanta bien la brisa marina.",
   "Hojas en roseta al final de las ramas y flores blancas con olor a azahar.", "seto litoral");
-p("Galán de noche", "Galant de nit", "Cestrum nocturnum", "Solanaceae", "Arbusto", "Perenne", "Cultivada / ornamental",
+p("Galán de noche", "Galant de nit / dama de nit", "Cestrum nocturnum", "Solanaceae", "Arbusto", "Perenne", "Cultivada / ornamental",
   "Patios y jardines.",
   "Arbusto aromático.",
   "Sus flores verdosas sueltan un perfume muy fuerte solo por la noche.", "toxica");
@@ -1040,7 +1040,7 @@ p("Rosa de Siria", "Hibisc de Síria", "Hibiscus syriacus", "Malvaceae", "Arbust
   "Jardines y setos.",
   "Arbusto de flor de verano; aguanta el frío.",
   "Como el hibisco pero de hoja caduca y lobulada; flores lilas, rosas o blancas.", "seto");
-p("Árbol de Júpiter", "Lagerstròmia", "Lagerstroemia indica", "Lythraceae", "Arbusto", "Caduca", "Cultivada / ornamental",
+p("Árbol de Júpiter", "Lagerstròmia / arbre de Júpiter", "Lagerstroemia indica", "Lythraceae", "Arbusto", "Caduca", "Cultivada / ornamental",
   "Calles, rotondas y jardines.",
   "Arbolito de flor de verano.",
   "Flores rosas arrugadas en verano y corteza lisa que se pela dejando manchas.", "urbano");
