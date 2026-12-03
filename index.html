@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flora Valenciana · Estudio FP Jardinería</title>
+  <meta name="description" content="Preguntas tipo test para estudiar las plantas, arbustos, flores y árboles de la Comunitat Valenciana.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" data-go="inicio">🌿 <span>Flora Valenciana</span></button>
+    <nav>
+      <button data-go="inicio">Test</button>
+      <button data-go="fichas">Fichas</button>
+      <button data-go="fallos">Fallos <span id="badge-fallos" class="badge" hidden></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="view">
+      <div class="hero">
+        <h1>Estudia la flora de la Comunitat Valenciana</h1>
+        <p>Preguntas tipo test sobre árboles, arbustos, aromáticas, flores, trepadoras y palmeras: nombre común, científico, en valenciano, familia y fotos.</p>
+      </div>
+
+      <div class="card">
+        <h2>1. ¿Qué quieres practicar?</h2>
+        <div class="chips" id="modos"></div>
+      </div>
+
+      <div class="card">
+        <h2>2. ¿Qué plantas?</h2>
+        <div class="chips" id="tipos"></div>
+        <div class="chips small" id="origenes"></div>
+      </div>
+
+      <div class="card">
+        <h2>3. ¿Cómo respondes?</h2>
+        <div class="row">
+          <div class="chips" id="formas"></div>
+          <label class="select">Preguntas
+            <select id="num">
+              <option>10</option><option selected>20</option><option>30</option><option value="0">Todas</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint" id="hint-escribir" hidden>En modo escribir no importan las mayúsculas ni las tildes. Si hay varios nombres separados por “/”, vale cualquiera.</p>
+      </div>
+
+      <button class="btn big" id="empezar">Empezar test</button>
+      <p class="hint center" id="contador"></p>
+      <div id="stats" class="stats"></div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="view" hidden>
+      <div class="progress"><div id="barra"></div></div>
+      <div class="quiz-meta">
+        <span id="q-num"></span>
+        <span id="q-score"></span>
+      </div>
+      <div class="card question">
+        <p class="q-tag" id="q-tag"></p>
+        <div id="q-foto" class="foto" hidden></div>
+        <h2 id="q-texto"></h2>
+        <div id="q-opciones" class="opciones"></div>
+        <form id="q-form" class="escribir" hidden autocomplete="off">
+          <input id="q-input" type="text" placeholder="Escribe tu respuesta" autocapitalize="off" spellcheck="false">
+          <button class="btn" type="submit">Comprobar</button>
+        </form>
+        <div id="q-feedback" class="feedback" hidden></div>
+        <div class="q-actions">
+          <button class="btn ghost" id="salir">Salir</button>
+          <button class="btn" id="siguiente" hidden>Siguiente →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section id="resultados" class="view" hidden>
+      <div class="card center">
+        <div class="nota" id="r-nota"></div>
+        <h2 id="r-msg"></h2>
+        <p id="r-detalle"></p>
+        <div class="row center-row">
+          <button class="btn" id="repetir">Otro test igual</button>
+          <button class="btn ghost" id="repasar-fallos-test">Repetir solo fallos</button>
+          <button class="btn ghost" data-go="inicio">Inicio</button>
+        </div>
+      </div>
+      <div id="r-lista"></div>
+    </section>
+
+    <!-- FICHAS -->
+    <section id="fichas" class="view" hidden>
+      <div class="card">
+        <input id="buscar" type="search" placeholder="Buscar por nombre, científico, valenciano o familia…">
+        <div class="chips small" id="f-tipos"></div>
+      </div>
+      <p class="hint" id="f-contador"></p>
+      <div id="f-lista" class="grid"></div>
+    </section>
+
+    <!-- FALLOS -->
+    <section id="fallos" class="view" hidden>
+      <div class="card">
+        <h2>Plantas que más fallas</h2>
+        <p class="hint">Cada vez que fallas una planta se suma aquí. Cuando la aciertas, baja. Practícalas con un test solo de fallos.</p>
+        <div class="row">
+          <button class="btn" id="test-fallos">Test de mis fallos</button>
+          <button class="btn ghost" id="borrar-fallos">Borrar historial</button>
+        </div>
+      </div>
+      <div id="fallos-lista" class="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    Hecho para estudiar FP de Jardinería · Fotos de <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> vía Wikipedia · Revisa siempre con tus apuntes.
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box">
+      <button class="cerrar" id="modal-cerrar" aria-label="Cerrar">✕</button>
+      <div id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <script src="data/plantas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
